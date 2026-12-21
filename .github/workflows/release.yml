@@ -111,6 +111,7 @@ jobs:
           name: umbra-mapping-${{ steps.version.outputs.tag }}
           path: app/build/outputs/mapping/release/mapping.txt
           if-no-files-found: error
+          retention-days: 1
 
       - name: Sign and verify APKs
         id: apk

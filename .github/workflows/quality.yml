@@ -58,3 +58,4 @@ jobs:
           path: |
             app/build/reports/
             app/build/outputs/apk/debug/*.apk
+          retention-days: 1
